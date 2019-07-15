@@ -1,4 +1,4 @@
-##Testing a React-Redux app using Jest and Enzyme
+## Testing a React-Redux app using Jest and Enzyme
 
 * Jest – Unit testing framework for React.js
 
